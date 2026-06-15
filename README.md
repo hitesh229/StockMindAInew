@@ -1,0 +1,2 @@
+# StockMindAI
+Stick Market AI
