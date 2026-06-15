@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StockMindAI: AI-Powered Stock Market Intelligence Platform
 
 **StockMindAI** is a premium, full-scale financial intelligence platform engineered to simulate a professional trading desk environment (e.g., Bloomberg Terminal and TradingView). The system combines deep statistical indicators, FinBERT neural network news sentiment, Monte Carlo price forecasting models, active alert triggers, and an augmented RAG conversational financial advisor.
@@ -105,3 +106,7 @@ Serves the React dashboard SPA on `http://localhost:5173`.
 
 ## 🔒 License & Disclaimer
 This platform is a financial intelligence and education dashboard simulator. All analytical consensus ratings and Monte Carlo predictions represent statistical calculations and do not constitute certified investment advice.
+=======
+# StockMindAI
+Stick Market AI
+>>>>>>> a3821b10e1094deb956d797f476845fbb11530b9
